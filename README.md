@@ -4,7 +4,7 @@
 
 # MineLauncher — лаунчер Майнкрафт для ПК и Андроид
 
-**Бесплатный лаунчер Minecraft без лицензии: все версии (), моды, шейдеры, скины и сервера — в один клик.**
+**Бесплатный лаунчер Minecraft без лицензии: все версии (26.4.1, 26.3, 1.21.11), моды, шейдеры, скины и сервера — в один клик.**
 
 [**⬇ Скачать для Windows**](https://minelauncher.me/api/updates/download) · [**⬇ Скачать APK**](https://minelauncher.me/api/updates/download?platform=android) · [Сайт](https://minelauncher.me) · [Релизы](https://github.com/mine-launcher/MineLauncher/releases/latest) · [Сервера Майнкрафт](https://monitoringminecraft.com)
 
@@ -26,8 +26,8 @@
 ## Возможности
 
 - **Без лицензии** — не нужно покупать игру: ввёл любой ник и играешь
-- **Все версии Майнкрафта** —  и все остальные
-- **Моды и шейдеры в один клик** — , OptiFine: 40+ встроенных модов, без инсталлеров
+- **Все версии Майнкрафта** — 26.4.1, 26.3, 1.21.11, 26.4, 26.2 и все остальные
+- **Моды и шейдеры в один клик** — Fabric, NeoForge, Quilt, OptiFine: 40+ встроенных модов, без инсталлеров
 - **Java автоматически** — лаунчер сам скачивает нужную Java под каждую версию игры
 - **Сервера прямо в лаунчере** — встроенный мониторинг: название, онлайн, версия, подключение по клику
 - **Без рекламы** — никаких баннеров, навязанных серверов и стороннего ПО
@@ -47,7 +47,7 @@
 ## FAQ
 
 **Как играть в Майнкрафт без лицензии?**
-Скачай MineLauncher, введи любой ник и нажми «Играть». Одиночная игра, моды,  — всё работает. На сервера тоже можно заходить — большинство крупных проектов поддерживают игроков без лицензии.
+Скачай MineLauncher, введи любой ник и нажми «Играть». Одиночная игра, моды, Fabric, NeoForge, Quilt — всё работает. На сервера тоже можно заходить — большинство крупных проектов поддерживают игроков без лицензии.
 
 **Как скачать Майнкрафт на Андроид бесплатно?**
 В разделе «Скачать» выбери вкладку Android — ставь из RuStore или скачай APK. <a href="/android">На телефоне MineLauncher</a> умеет почти всё то же, что на ПК: любой ник, все версии, моды и сборки в один клик. Шейдеры пока только на ПК.
@@ -72,6 +72,6 @@
 
 ---
 
-<sub>MineLauncher is a free Minecraft launcher for Windows and Android: every game version, one-click mods and shaders (, OptiFine), built-in server browser, auto Java setup. No license required.</sub>
+<sub>MineLauncher is a free Minecraft launcher for Windows and Android: every game version, one-click mods and shaders (Fabric, NeoForge, Quilt, OptiFine), built-in server browser, auto Java setup. No license required.</sub>
 
 <sub>MineLauncher не аффилирован с Mojang Studios и Microsoft. Minecraft является товарным знаком Mojang Synergies AB.</sub>
