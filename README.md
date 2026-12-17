@@ -8,7 +8,7 @@
 
 [**⬇ Скачать для Windows**](https://minelauncher.me/api/updates/download) · [**⬇ Скачать APK**](https://minelauncher.me/api/updates/download?platform=android) · [Сайт](https://minelauncher.me) · [Релизы](https://github.com/mine-launcher/MineLauncher/releases/latest) · [Сервера Майнкрафт](https://monitoringminecraft.com)
 
-68 000+ установок
+69 000+ установок
 
 </div>
 
@@ -37,7 +37,7 @@
 ## Как начать играть
 
 1. [Скачай MineLauncher](https://minelauncher.me/api/updates/download) и запусти `MineLauncher.exe`
-2. Введи любой ник и выбери версию Майнкрафта (последняя — 26.4)
+2. Введи любой ник и выбери версию Майнкрафта (последняя — 26.4.1)
 3. Нажми «Играть» — лаунчер сам скачает клиент игры и Java
 
 ## Безопасность
