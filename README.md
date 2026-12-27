@@ -2,7 +2,7 @@
 
 <p align="center"><a href="https://minelauncher.me/api/updates/download"><picture><source media="(prefers-color-scheme: dark)" srcset="https://minelauncher.me/github/btn-windows-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://minelauncher.me/github/btn-windows-light.png"><img src="https://minelauncher.me/github/btn-windows-light.png" width="50%" alt="Скачать для Windows"></picture></a><a href="https://minelauncher.me/api/updates/download?platform=android"><picture><source media="(prefers-color-scheme: dark)" srcset="https://minelauncher.me/github/btn-android-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://minelauncher.me/github/btn-android-light.png"><img src="https://minelauncher.me/github/btn-android-light.png" width="50%" alt="Скачать для Android"></picture></a></p>
 
-<p align="center"><a href="https://github.com/mine-launcher/MineLauncher/releases/latest"><img src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v3.5.1-15803d?labelColor=1f2937" alt="Версия: 3.5.1"></a> <a href="https://minelauncher.me"><img src="https://img.shields.io/badge/%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-75%20000%2B-15803d?labelColor=1f2937" alt="Установки: 75 000+"></a> <a href="https://minelauncher.me"><img src="https://img.shields.io/badge/%D0%9C%D0%B0%D0%B9%D0%BD%D0%BA%D1%80%D0%B0%D1%84%D1%82-1.0%20%E2%80%93%2026.4.1-15803d?labelColor=1f2937" alt="Майнкрафт: от 1.0 до 26.4.1"></a> <a href="https://minelauncher.me/bez-virusov"><img src="https://img.shields.io/badge/VirusTotal-%D0%BE%D1%82%D1%87%D1%91%D1%82%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82-15803d?labelColor=1f2937" alt="VirusTotal: отчёт открыт"></a></p>
+<p align="center"><a href="https://github.com/mine-launcher/MineLauncher/releases/latest"><img src="https://img.shields.io/badge/%D0%B2%D0%B5%D1%80%D1%81%D0%B8%D1%8F-v3.5.3-15803d?labelColor=1f2937" alt="Версия: 3.5.3"></a> <a href="https://minelauncher.me"><img src="https://img.shields.io/badge/%D1%83%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B8-75%20000%2B-15803d?labelColor=1f2937" alt="Установки: 75 000+"></a> <a href="https://minelauncher.me"><img src="https://img.shields.io/badge/%D0%9C%D0%B0%D0%B9%D0%BD%D0%BA%D1%80%D0%B0%D1%84%D1%82-1.0%20%E2%80%93%2026.4.1-15803d?labelColor=1f2937" alt="Майнкрафт: от 1.0 до 26.4.1"></a> <a href="https://minelauncher.me/bez-virusov"><img src="https://img.shields.io/badge/VirusTotal-%D0%BE%D1%82%D1%87%D1%91%D1%82%20%D0%BE%D1%82%D0%BA%D1%80%D1%8B%D1%82-15803d?labelColor=1f2937" alt="VirusTotal: отчёт открыт"></a></p>
 
 <p align="center"><b>MineLauncher — бесплатный лаунчер Майнкрафт для компьютера и телефона.</b><br>Покупать игру не нужно: придумай ник и играй.</p>
 
@@ -16,6 +16,16 @@
 - **Лента серверов:** где сегодня вайп, ивент или турнир
 - **Перенос:** <a href="https://minelauncher.me/perenesti-mir">миры и сборки из другого лаунчера</a> скопируются сами
 
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://minelauncher.me/github/h-view-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://minelauncher.me/github/h-view-light.png"><img src="https://minelauncher.me/github/h-view-light.png" width="28" alt="" align="absmiddle"></picture> Новый вид
+
+<p><img src="https://minelauncher.me/github/see-look.png" width="100%" alt="Главный экран в четырёх темах: ночь, закат, лёд и море"></p>
+
+- **Персонаж в 3D:** стоит на главном экране, его можно крутить мышкой
+- **Темы:** перекрашивают весь лаунчер, выбери свою
+- **Живые фоны и экраны загрузки:** звездопад, лава, северное сияние, море
+- **Время суток:** утром на главном экране рассвет, вечером звёзды
+- **Зима:** снег и гирлянда
+
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://minelauncher.me/github/h-mods-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://minelauncher.me/github/h-mods-light.png"><img src="https://minelauncher.me/github/h-mods-light.png" width="28" alt="" align="absmiddle"></picture> Моды и сборки
 
 <p><img src="https://minelauncher.me/github/see-mods.png" width="100%" alt="Каталог модов"></p>
@@ -24,7 +34,15 @@
 - **Загрузчики:** Fabric, Forge, NeoForge, Quilt и OptiFine лаунчер ставит сам
 - **Свои клиенты:** у каждого свои моды, миры и настройки, они не мешают друг другу
 - **Поделиться клиентом:** друг введёт код и получит те же моды
-- **Удобства:** приближение, координаты и карта включаются одним переключателем
+- **Удобства:** приближение и карта включаются одним переключателем
+
+## <picture><source media="(prefers-color-scheme: dark)" srcset="https://minelauncher.me/github/h-fast-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://minelauncher.me/github/h-fast-light.png"><img src="https://minelauncher.me/github/h-fast-light.png" width="28" alt="" align="absmiddle"></picture> Оптимизация
+
+<p><img src="https://minelauncher.me/github/see-lag.png" width="100%" alt="Лаунчер нашёл, почему игра тормозит, и предлагает всё исправить"></p>
+
+- **Игра тормозит:** лаунчер проверит память, моды, шейдеры и графику, покажет, что мешает, и сам всё настроит
+- **Слабый компьютер:** включи лёгкую графику в игре и лёгкий режим лаунчера
+- **ФПС и координаты:** видны прямо в игре, включаются одним переключателем
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://minelauncher.me/github/h-skins-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://minelauncher.me/github/h-skins-light.png"><img src="https://minelauncher.me/github/h-skins-light.png" width="28" alt="" align="absmiddle"></picture> Скин и вещи
 
@@ -33,7 +51,8 @@
 - **Вещи:** шапки, крылья, питомцы, костюмы и эмоции, выбор огромный. В игре их видят все, кто тоже играет через MineLauncher
 - **Гардероб:** скины, плащи и все твои вещи в одном месте
 - **Рисовалка:** нарисуй свой скин, плащ или элитры
-- **Магазин и рынок:** бери вещи за монеты и выкладывай свои работы
+- **Магазин:** бери вещи за монеты
+- **Рынок:** игроки выкладывают свои сборки, карты, скины и темы, ты тоже можешь
 
 <p><img src="https://minelauncher.me/github/see-shop.png" width="100%" alt="Магазин вещей"></p>
 
@@ -41,7 +60,8 @@
 
 <p><img src="https://minelauncher.me/github/see-chat.png" width="100%" alt="Общий чат и друзья в лаунчере"></p>
 
-- **Друзья:** видно, кто в сети и где играет. Переписывайся и зови на сервер
+- **Друзья:** видно, кто в сети и где играет, к другу можно зайти на сервер
+- **Личные сообщения:** пиши друзьям прямо в лаунчере
 - **Пати:** собери до 5 игроков и зайдите на сервер вместе
 - **Общий чат и форум:** спроси совета, найди команду, покажи постройку
 - **Топы:** кто играет больше всех
@@ -60,13 +80,12 @@
 
 - **Игра вылетела:** лаунчер скажет простыми словами, почему, и предложит починить
 - **Мешает мод:** лаунчер найдёт его и предложит убрать
-- **Игра тормозит:** лаунчер найдёт причину и подскажет, что исправить
 - **Копии миров:** делаются сами после игры, старый мир можно вернуть
 - **Не помогло:** спроси игроков на форуме или напиши нам
 
 Для друзей, вещей, рынка и наград войди через Telegram, это бесплатно. Играть можно и без входа.
 
-**На телефоне** есть игра, моды, сборки, сервера, скины и плащи. Шейдеры, друзья, вещи и награды пока только на компьютере.
+**На телефоне** есть игра, моды, сборки, сервера, скины и плащи. Темы, шейдеры, друзья, вещи, рынок и награды пока только на компьютере.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://minelauncher.me/github/h-start-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://minelauncher.me/github/h-start-light.png"><img src="https://minelauncher.me/github/h-start-light.png" width="28" alt="" align="absmiddle"></picture> Как начать
 
