@@ -85,7 +85,7 @@
 
 Для друзей, вещей, рынка и наград войди через Telegram, это бесплатно. Играть можно и без входа.
 
-**На телефоне** есть игра, моды, сборки, сервера, скины и плащи. Темы, шейдеры, друзья, вещи, рынок и награды пока только на компьютере.
+**На телефоне** есть почти всё то же: игра, моды, сборки, сервера, скины, плащи, темы, друзья, чат, вещи, рынок и награды. Новая версия сначала выходит на сайте, в RuStore чуть позже.
 
 ## <picture><source media="(prefers-color-scheme: dark)" srcset="https://minelauncher.me/github/h-start-dark.png"><source media="(prefers-color-scheme: light)" srcset="https://minelauncher.me/github/h-start-light.png"><img src="https://minelauncher.me/github/h-start-light.png" width="28" alt="" align="absmiddle"></picture> Как начать
 
